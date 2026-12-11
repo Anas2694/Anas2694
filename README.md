@@ -24,18 +24,18 @@ I'm a full-stack developer who builds production-ready, cloud-deployed applicati
 | **PostVisit** | Turns medical reports into understandable health insights, trends, and contextual chat. | [Live](https://postvisit-healthcare.onrender.com) · [Code](https://github.com/Anas2694/PostVisit-healthcare) |
 | **ExitLens** | Tracks user behavior and converts sessions into actionable UX insights. | [Live](https://exitlens-app.onrender.com) · [Code](https://github.com/Anas2694/ExitLens) |
 | **UrbanStay** | Full-stack vacation-rental platform with listings, bookings, maps, reviews, and email notifications. | [Live](https://urbanstay-81ly.onrender.com) · [Code](https://github.com/Anas2694/UrbanStay) |
-| **OwnTrace** · _In active development_ | Personal digital-identity and privacy-control platform with account discovery and breach checks. | [Code](https://github.com/Anas2694/owntrace) |
+| **OwnTrace** | Finds accounts and subscriptions from Gmail and Outlook headers, checks for breaches, and answers questions through TRACE. | [Live](https://owntrace2.duckdns.org) · [Code](https://github.com/Anas2694/owntrace) |
 
 ## Skills and stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,nodejs,express,mongodb,sqlite,bootstrap,docker,gcp,git,github,linux,vscode,postman&perline=10" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,nodejs,express,mongodb,redis,sqlite,bootstrap,docker,aws,gcp,git,github,linux,vscode,postman&perline=10" alt="Technology icons" />
 </p>
 
 - **Frontend:** React, HTML, CSS, JavaScript, EJS, Bootstrap, responsive UI
-- **Backend:** Node.js, Express, REST APIs, authentication, multi-tenant architecture
-- **Data:** MongoDB, Mongoose, SQLite, SQL, data-processing pipelines
-- **Cloud and tools:** Google Cloud, Docker, Git, GitHub, Postman, VS Code, Render, Vercel
+- **Backend:** Node.js, Express, REST APIs, OAuth 2.0, BullMQ, multi-tenant architecture
+- **Data:** MongoDB, Mongoose, Redis, SQLite, SQL, data-processing pipelines
+- **Cloud and tools:** AWS EC2, Google Cloud, Docker, Git, GitHub, Postman, VS Code, Render, Vercel
 
 ## GitHub activity
 
@@ -49,7 +49,7 @@ I'm a full-stack developer who builds production-ready, cloud-deployed applicati
 
 <p align="center">
   <a href="https://anas-portfolio-2004.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://resume-mu-blond.vercel.app"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
+  <a href="https://anas-portfolio-2004.vercel.app/assets/MohdViquaruddinAnas_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/mohd-viquaruddin-anas-402a14282"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:viquaruddinanas2694@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
