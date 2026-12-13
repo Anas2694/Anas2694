@@ -48,8 +48,8 @@ I'm a full-stack developer who builds production-ready, cloud-deployed applicati
 ## Connect
 
 <p align="center">
-  <a href="https://anas-portfolio-2004.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://anas-portfolio-2004.vercel.app/assets/MohdViquaruddinAnas_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
+  <a href="https://anasbuilds.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://anasbuilds.vercel.app/assets/MohdViquaruddinAnas_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/mohd-viquaruddin-anas-402a14282"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:viquaruddinanas2694@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
