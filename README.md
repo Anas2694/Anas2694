@@ -24,7 +24,7 @@ I'm a full-stack developer who builds production-ready, cloud-deployed applicati
 | **PostVisit** | Turns medical reports into understandable health insights, trends, and contextual chat. | [Live](https://postvisit-healthcare.onrender.com) · [Code](https://github.com/Anas2694/PostVisit-healthcare) |
 | **ExitLens** | Tracks user behavior and converts sessions into actionable UX insights. | [Live](https://exitlens-app.onrender.com) · [Code](https://github.com/Anas2694/ExitLens) |
 | **UrbanStay** | Full-stack vacation-rental platform with listings, bookings, maps, reviews, and email notifications. | [Live](https://urbanstay-81ly.onrender.com) · [Code](https://github.com/Anas2694/UrbanStay) |
-| **OwnTrace** | Finds accounts and subscriptions from Gmail and Outlook headers, checks for breaches, and answers questions through TRACE. | [Live](https://owntrace2.duckdns.org) · [Code](https://github.com/Anas2694/owntrace) |
+| **OwnTrace** | Finds accounts and subscriptions from Gmail and Outlook headers, checks for breaches, and answers questions through TRACE. | [Live](https://owntrace.pages.dev/) · [Code](https://github.com/Anas2694/owntrace) |
 
 ## Skills and stack
 
